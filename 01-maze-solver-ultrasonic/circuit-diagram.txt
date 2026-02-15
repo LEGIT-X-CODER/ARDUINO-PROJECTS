@@ -1,0 +1,113 @@
+# Circuit Diagram - Maze Solver Robot
+
+## Components
+- Arduino Uno
+- 3x HC-SR04 Ultrasonic Sensors
+- L298N Motor Driver Module
+- 2x DC Motors (with wheels)
+- 9V Battery
+- Chassis
+
+## Circuit Connections
+
+### Ultrasonic Sensors
+
+**Front Sensor:**
+```
+HC-SR04 Front    →    Arduino Uno
+VCC              →    5V
+GND              →    GND
+Trig             →    Pin 7
+Echo             →    Pin 6
+```
+
+**Left Sensor:**
+```
+HC-SR04 Left     →    Arduino Uno
+VCC              →    5V
+GND              →    GND
+Trig             →    Pin 5
+Echo             →    Pin 4
+```
+
+**Right Sensor:**
+```
+HC-SR04 Right    →    Arduino Uno
+VCC              →    5V
+GND              →    GND
+Trig             →    Pin 3
+Echo             →    Pin 2
+```
+
+### L298N Motor Driver
+
+```
+L298N            →    Arduino Uno
+IN1              →    Pin 8
+IN2              →    Pin 9
+IN3              →    Pin 10
+IN4              →    Pin 11
+ENA (PWM)        →    Pin 5
+ENB (PWM)        →    Pin 6
+GND              →    GND
+```
+
+```
+L298N            →    Power & Motors
+12V              →    9V Battery (+)
+GND              →    9V Battery (-)
+OUT1             →    Left Motor (+)
+OUT2             →    Left Motor (-)
+OUT3             →    Right Motor (+)
+OUT4             →    Right Motor (-)
+```
+
+### Power Supply
+
+```
+Arduino Uno      →    USB Cable or 9V Battery via Vin pin
+L298N            →    9V Battery (for motors)
+All GND          →    Common Ground
+```
+
+## Assembly Notes
+
+1. Mount all components on robot chassis
+2. Position sensors: Front facing forward, Left at 90° left, Right at 90° right
+3. Ensure all grounds are connected together
+4. Test each sensor individually before final assembly
+5. Calibrate motor speeds if robot doesn't move straight
+
+## Wiring Diagram (ASCII)
+
+```
+                    Arduino Uno
+                   ┌──────────┐
+    Front Sensor   │          │
+    Trig ─────────→│ 7        │
+    Echo ─────────→│ 6        │
+                   │          │
+    Left Sensor    │          │
+    Trig ─────────→│ 5        │
+    Echo ─────────→│ 4        │
+                   │          │
+    Right Sensor   │          │
+    Trig ─────────→│ 3        │
+    Echo ─────────→│ 2        │
+                   │          │
+                   │ 8  ←─────┼─ L298N IN1
+                   │ 9  ←─────┼─ L298N IN2
+                   │ 10 ←─────┼─ L298N IN3
+                   │ 11 ←─────┼─ L298N IN4
+                   │ 5  ←─────┼─ L298N ENA
+                   │ 6  ←─────┼─ L298N ENB
+                   │          │
+                   │ 5V ←─────┼─ Sensors VCC
+                   │ GND ←────┼─ Common GND
+                   └──────────┘
+
+         9V Battery
+            │
+            ├──→ L298N 12V
+            └──→ L298N GND
+```

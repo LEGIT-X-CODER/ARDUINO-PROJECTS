@@ -1,0 +1,8 @@
+Arduino Uno - 1
+HC-SR04 Ultrasonic Sensor - 3
+L298N Motor Driver Module - 1
+DC Motors (with wheels) - 2
+9V Battery - 1
+Robot Chassis - 1
+Jumper Wires (Male-Male) - 20
+Jumper Wires (Male-Female) - 10

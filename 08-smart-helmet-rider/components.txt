@@ -1,0 +1,22 @@
+HELMET UNIT:
+Arduino Nano - 1
+MQ-2 Smoke Sensor - 1
+MQ-3 Alcohol Sensor - 1
+IR Sensor Module - 1
+433MHz RF Transmitter - 1
+LED Green - 1
+LED Red - 1
+9V Battery - 1
+
+BIKE UNIT:
+Arduino Nano - 1
+433MHz RF Receiver - 1
+5V Relay Module - 1
+Buzzer - 1
+LED Green - 1
+LED Red - 1
+12V Power from bike - 1
+
+COMMON:
+Jumper Wires - 30
+Antenna for RF modules - 2

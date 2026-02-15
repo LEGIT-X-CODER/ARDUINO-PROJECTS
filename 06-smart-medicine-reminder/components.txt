@@ -1,0 +1,7 @@
+Arduino Uno - 1
+TM1637 4-Digit 7-Segment Display - 1
+4x4 Matrix Keypad - 1
+DS1307 RTC Module - 1
+Buzzer - 1
+CR2032 Battery (for RTC) - 1
+Jumper Wires - 20

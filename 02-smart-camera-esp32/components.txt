@@ -1,0 +1,6 @@
+ESP32-CAM Module - 1
+SG90 Servo Motor - 3
+5V 2A Power Supply - 1
+FTDI Programmer (for uploading code) - 1
+Jumper Wires - 15
+Mounting bracket for servos - 1

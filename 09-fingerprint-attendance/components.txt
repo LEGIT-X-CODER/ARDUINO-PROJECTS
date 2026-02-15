@@ -1,0 +1,11 @@
+Arduino Uno - 1
+R307 Fingerprint Sensor Module - 1
+16x2 I2C LCD Display - 1
+Buzzer - 1
+LED Green - 1
+LED Red - 1
+220Ω Resistors - 2
+Push Button (Enroll) - 1
+Push Button (Delete) - 1
+10kΩ Resistors (pull-up) - 2
+Jumper Wires - 20

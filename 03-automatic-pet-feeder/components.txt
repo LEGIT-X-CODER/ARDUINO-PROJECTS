@@ -1,0 +1,10 @@
+Arduino Uno - 1
+IR Sensor Module - 1
+HC-SR04 Ultrasonic Sensor - 1
+SG90 Servo Motor - 1
+5V Relay Module - 1
+Water/Soap Pump (5V) - 1
+Food Container - 1
+Pet Bowl - 1
+Jumper Wires - 15
+9V Battery or 5V Power Supply - 1

@@ -1,0 +1,7 @@
+Arduino Uno - 1
+TTP223 Capacitive Touch Sensor - 8
+Piezo Buzzer - 1
+LED (optional) - 3
+220Ω Resistors (for LEDs) - 3
+Jumper Wires - 20
+Breadboard - 1

@@ -1,0 +1,7 @@
+Arduino Uno - 1
+LDR (Light Dependent Resistor) - 4
+10kΩ Resistors - 4
+SG90 Servo Motors - 2
+Solar Panel - 1
+Mounting bracket - 1
+Jumper Wires - 20

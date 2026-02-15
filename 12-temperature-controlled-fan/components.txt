@@ -1,0 +1,11 @@
+Arduino Uno - 1
+LM35 Temperature Sensor - 1
+DC Fan (5V or 12V) - 1
+L293D Motor Driver IC or NPN Transistor - 1
+LED Green - 1
+LED Yellow - 1
+LED Red - 1
+220Ω Resistors - 3
+Jumper Wires - 15
+Power Supply (matching fan voltage) - 1
+Optional: 16x2 LCD Display - 1

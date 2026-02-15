@@ -1,0 +1,9 @@
+Arduino Uno - 1
+HC-SR04 Ultrasonic Sensor - 1
+5V Water Pump or Soap Dispenser - 1
+5V Relay Module - 1
+Buzzer - 1
+LED - 1
+220Ω Resistor - 1
+Jumper Wires - 15
+9V Battery or 5V Power Supply - 1

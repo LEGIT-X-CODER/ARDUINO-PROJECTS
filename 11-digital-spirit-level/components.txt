@@ -1,0 +1,8 @@
+Arduino Uno - 1
+MPU6050 Gyroscope/Accelerometer Module - 1
+16x2 I2C LCD Display - 1
+Buzzer - 1
+LED Green - 1
+LED Red - 1
+220Ω Resistors - 2
+Jumper Wires - 15

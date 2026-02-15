@@ -1,0 +1,9 @@
+Arduino Uno - 1
+FlySky FS-iA6B Receiver (6 channel) - 1
+FlySky CT6B Transmitter - 1
+L293D Motor Driver IC - 1
+DC Motors (with wheels) - 2
+SG90 Servo Motors - 4
+7.4V LiPo Battery - 1
+Robot Chassis - 1
+Jumper Wires - 30

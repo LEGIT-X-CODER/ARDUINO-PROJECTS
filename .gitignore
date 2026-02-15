@@ -1,0 +1,57 @@
+# Arduino IDE files
+*.hex
+*.eep
+*.elf
+*.map
+*.sym
+*.lss
+*.lst
+*.o
+*.d
+*.a
+
+# Build directories
+build/
+*.build/
+
+# Libraries (if you want to exclude them)
+# libraries/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~.nib
+
+# IDE specific
+.idea/
+*.iml
+
+# Python (if using any scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Documentation build
+docs/_build/
+
+# Logs
+*.log
